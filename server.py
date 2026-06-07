@@ -27,4 +27,5 @@ def saved_jokes():
     except FileNotFoundError:
         return jsonify([])
 
-app.run()
+if __name__ == "__main__":
+    app.run()
