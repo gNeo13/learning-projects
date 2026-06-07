@@ -1,0 +1,8 @@
+.env
+.DS_Store
+__pycache__/
+flag.txt
+errors.txt
+message.txt
+output.txt
+inbox/
